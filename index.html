@@ -368,6 +368,10 @@ footer{background:#070708;color:var(--text-dark-muted);
 .follow-btn{background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.05))!important;border:1px solid rgba(255,255,255,.24)!important;box-shadow:0 18px 42px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.30)}
 .about-photo{border:1px solid rgba(255,255,255,.28)}
 @media (max-width:760px){.nav{-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8)}}
+
+.proj-link{cursor:pointer}
+.watch-video{display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:12px 18px;border-radius:999px;color:#fff!important;font-weight:800;text-decoration:none;background:linear-gradient(135deg,rgba(255,154,74,.92),rgba(255,86,0,.78));border:1px solid rgba(255,255,255,.45);-webkit-backdrop-filter:blur(16px) saturate(1.6);backdrop-filter:blur(16px) saturate(1.6);box-shadow:0 16px 36px rgba(255,106,0,.35),inset 0 1px 0 rgba(255,255,255,.65);transition:transform .25s ease,box-shadow .25s ease}
+.watch-video:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 22px 44px rgba(255,106,0,.45),inset 0 1px 0 rgba(255,255,255,.7)}
 </style>
 </head>
 <body>
@@ -517,7 +521,7 @@ footer{background:#070708;color:var(--text-dark-muted);
 
     <div class="proj-grid" data-stagger>
 
-      <article class="proj rise">
+      <article class="proj rise proj-link" data-href="https://publicpoll.sevainnovationchallenge.in/codexx" role="link" tabindex="0" aria-label="Open FarmConnect Seva video page">
         <div class="proj-visual">
           <span class="proj-tag">Concept</span><span class="proj-num">01</span>
           <svg viewBox="0 0 560 230" preserveAspectRatio="xMidYMid slice" role="img" aria-label="FarmConnect illustration: fields, sun and a phone showing market prices">
@@ -551,6 +555,7 @@ footer{background:#070708;color:var(--text-dark-muted);
             <div class="proj-row"><span class="k">My Role</span><span class="v">Team Lead, Team CODEXX — Seva First Innovation Challenge entry.</span></div>
           </div>
           <div class="chips"><span class="chip">Marathi-Friendly</span><span class="chip">Market Prices</span><span class="chip">Equipment Rental</span><span class="chip">Weather</span></div>
+          <a class="watch-video" href="https://publicpoll.sevainnovationchallenge.in/codexx" target="_blank" rel="noopener">▶ Watch FarmConnect Video ↗</a>
         </div>
       </article>
 
@@ -1087,5 +1092,5 @@ footer{background:#070708;color:var(--text-dark-muted);
   requestAnimationFrame(parallax);
 })();
 </script>
-</body>
+<script>document.querySelectorAll('.proj-link').forEach(function(c){function go(e){if(e.target.closest('a'))return;window.open(c.dataset.href,'_blank','noopener');}c.addEventListener('click',go);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go(e);}});});</script></body>
 </html>
