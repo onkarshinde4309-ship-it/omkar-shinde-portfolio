@@ -327,12 +327,13 @@ footer{background:#070708;color:var(--text-dark-muted);
 .hero{perspective:1200px;overflow:hidden}
 .hero .wrap{transform-style:preserve-3d}
 .hero .name{text-shadow:0 2px 0 rgba(255,122,26,.22),0 5px 0 rgba(255,122,26,.14),0 10px 28px rgba(0,0,0,.16);transform:translateZ(45px)}
-.hero .hello,.hero .hero-sub,.hero .hero-actions{transform:translateZ(35px)}
+.hero .hello,.hero .hero-sub{transform:translateZ(35px)}
+.hero-actions{transform:translateX(-50%) translateZ(35px)}
 .stage{transform-style:preserve-3d;will-change:transform}
 .stage::before,.stage::after{content:"";position:absolute;border-radius:50%;pointer-events:none;z-index:3}
-.stage::before{width:92px;height:92px;left:4%;top:16%;background:radial-gradient(circle at 30% 28%,#fff 0 12%,#ffb26b 28%,#ff6a00 68%,#c94e00 100%);box-shadow:0 24px 45px rgba(255,106,0,.35),inset -12px -14px 24px rgba(0,0,0,.22);animation:float3d 5s ease-in-out infinite;transform:translateZ(90px)}
-.stage::after{width:150px;height:150px;right:1%;top:8%;border:18px solid rgba(17,17,17,.9);box-shadow:0 22px 40px rgba(0,0,0,.18),inset 0 0 0 2px rgba(255,255,255,.35);animation:spinRing 11s linear infinite;transform:translateZ(70px)}
-.semicircle{box-shadow:inset -28px -30px 55px rgba(150,55,0,.28),inset 24px 24px 45px rgba(255,255,255,.28),0 35px 70px rgba(255,106,0,.28);transform:translateZ(10px)}
+.stage::before{width:64px;height:64px;left:-72px;top:42%;z-index:1;background:radial-gradient(circle at 30% 28%,#fff 0 12%,#ffb26b 28%,#ff6a00 68%,#c94e00 100%);box-shadow:0 24px 45px rgba(255,106,0,.35),inset -12px -14px 24px rgba(0,0,0,.22);animation:float3d 5s ease-in-out infinite;transform:translateZ(90px)}
+.stage::after{width:104px;height:104px;right:-82px;top:34%;z-index:1;border:13px solid rgba(17,17,17,.9);box-shadow:0 22px 40px rgba(0,0,0,.18),inset 0 0 0 2px rgba(255,255,255,.35);animation:spinRing 11s linear infinite;transform:translateZ(70px)}
+.semicircle{box-shadow:inset -28px -30px 55px rgba(150,55,0,.28),inset 24px 24px 45px rgba(255,255,255,.28),0 35px 70px rgba(255,106,0,.28);transform:translateX(-50%) translateZ(10px)}
 .portrait{filter:drop-shadow(0 28px 28px rgba(0,0,0,.28));transform:translateZ(80px)}
 .side{transform:translateZ(55px)}
 @keyframes float3d{0%,100%{margin-top:0}50%{margin-top:-24px}}
@@ -350,7 +351,7 @@ footer{background:#070708;color:var(--text-dark-muted);
 .about-photo{transform-style:preserve-3d;box-shadow:24px 28px 0 rgba(255,106,0,.22),0 35px 70px rgba(0,0,0,.35)}
 .follow-btn{transition:transform .25s ease,box-shadow .25s ease}
 .follow-btn:hover{transform:translateY(-5px) rotateX(10deg) rotateY(-6deg);box-shadow:0 18px 34px rgba(0,0,0,.25)}
-@media (max-width:760px){.stage::before{width:58px;height:58px;left:2%;top:12%}.stage::after{width:92px;height:92px;border-width:12px;right:0;top:5%}}
+@media (max-width:760px){.stage::before{width:44px;height:44px;left:0;top:40%}.stage::after{width:68px;height:68px;border-width:9px;right:0;top:30%}}
 @media (prefers-reduced-motion:reduce){.stage::before,.stage::after{animation:none}.proj,.skill-card,.do-card,.info-card,.highlight,.stage{transform:none!important}}
 
 /* ===== Strong glassmorphism ===== */
