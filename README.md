@@ -4,7 +4,7 @@ Personal portfolio website of **Omkar Shinde**, an AI/ML student and startup fou
 
 ## Live Website
 
-**https://omkarshinde4309.vercel.app**
+**https://omkarshindee-portfolio.vercel.app**
 
 ## About
 
